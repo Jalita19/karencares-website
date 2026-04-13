@@ -1,0 +1,166 @@
+body{
+  margin:0;
+  font-family:'Montserrat',sans-serif;
+}
+
+/* NAVBAR */
+header{
+  position:sticky;
+  top:0;
+  background:black;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 30px;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+}
+
+.donate-btn{
+  background:#AD0021;
+  padding:8px 15px;
+  border-radius:5px;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url('../images/hero.jpg');
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+/* BUTTONS */
+.btn{
+  background:#AD0021;
+  padding:12px 25px;
+  color:white;
+  text-decoration:none;
+  border-radius:5px;
+}
+
+.btn-outline{
+  border:2px solid white;
+  padding:12px 25px;
+  color:white;
+}
+
+/* IMPACT */
+.impact{
+  display:flex;
+  justify-content:space-around;
+  padding:50px;
+  background:#FFC400;
+}
+
+.counter{
+  text-align:center;
+}
+
+/* SECTIONS */
+.about-preview, .video, .cta{
+  padding:60px;
+  text-align:center;
+}
+
+.cta{
+  background:#34ADA5;
+  color:white;
+}
+
+
+
+
+
+
+
+
+.about-hero{
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('../images/hero.jpg');
+  color:white;
+  text-align:center;
+  padding:100px 20px;
+}
+
+.about-hero h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.about-container{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  padding:60px 10%;
+  gap:40px;
+}
+
+.about-text{
+  flex:1;
+}
+
+.about-text h2{
+  color:#AD0021;
+  margin-bottom:15px;
+}
+
+.about-image{
+  flex:1;
+}
+
+.about-image img{
+  width:100%;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* MISSION GRID */
+.mission-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:60px 10%;
+  background:#f9f9f9;
+}
+
+.mission-card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.mission-card:hover{
+  transform:translateY(-10px);
+}
+
+.mission-card h3{
+  color:#34ADA5;
+}
+
+/* CTA */
+.about-cta{
+  text-align:center;
+  padding:60px;
+  background:#FFC400;
+}
+
+.about-cta h2{
+  margin-bottom:10px;
+}

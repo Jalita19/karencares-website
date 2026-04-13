@@ -1,0 +1,451 @@
+/* GLOBAL RESET */
+body{
+  margin:0;
+  font-family:'Montserrat', sans-serif;
+  background:#f9f9f9;
+}
+
+/* ================= NAVBAR ================= */
+#navbar{
+  position:sticky;
+  top:0;
+  width:100%;
+  z-index:1000;
+
+  background:linear-gradient(90deg, rgba(0,0,0,0.95), rgba(0,0,0,0.85));
+  backdrop-filter:blur(12px);
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* FULL WIDTH + BETTER SPACING */
+.nav-container{
+  max-width:1400px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+}
+
+/* ================= LOGO ================= */
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo img{
+  height:65px;
+  transition:0.3s;
+}
+
+.logo img:hover{
+  transform:scale(1.05);
+}
+
+/* TEXT LOGO */
+.logo-main{
+  color:#FFC400;
+  font-weight:800;
+  font-size:1.3rem;
+  letter-spacing:1px;
+}
+
+.logo-sub{
+  color:white;
+  font-size:0.9rem;
+  letter-spacing:1px;
+}
+
+/* ================= NAVBAR ================= */
+#navbar{
+  position:sticky;
+  top:0;
+  width:100%;
+  z-index:1000;
+  background:rgba(0,0,0,0.9);
+  backdrop-filter:blur(10px);
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* MAIN CONTAINER */
+.nav-container{
+  max-width:1400px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+}
+
+/* ================= LEFT SIDE (LOGO + NAME) ================= */
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* IMAGE */
+.logo img{
+  height:65px;
+}
+
+/* TEXT */
+.logo-text{
+  display:flex;
+  flex-direction:column;
+  line-height:1;
+}
+
+.logo-main{
+  color:#FFC400;
+  font-weight:800;
+  font-size:1.4rem;   /* BIGGER */
+  letter-spacing:1px;
+}
+
+.logo-sub{
+  color:white;
+  font-size:1rem;     /* BIGGER */
+}
+
+/* ================= RIGHT SIDE ================= */
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+/* LINKS */
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:1.15rem;   /* BIGGER */
+  font-weight:600;
+  position:relative;
+  transition:0.3s;
+}
+
+/* UNDERLINE */
+.nav-links a::after{
+  content:'';
+  position:absolute;
+  width:0%;
+  height:3px;
+  background:#FFC400;
+  bottom:-6px;
+  left:0;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#FFC400;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* ================= DONATE BUTTON ================= */
+.donate-btn{
+  background:linear-gradient(45deg,#AD0021,#ff4d6d);
+  padding:14px 30px;
+  border-radius:40px;
+  color:white;
+  font-weight:700;
+  font-size:1.1rem;
+  text-decoration:none;
+
+  margin-left:20px;
+
+  box-shadow:0 4px 15px rgba(173,0,33,0.4);
+  transition:0.3s;
+}
+
+.donate-btn:hover{
+  transform:translateY(-3px) scale(1.05);
+  box-shadow:0 8px 25px rgba(173,0,33,0.6);
+}
+
+/* ================= RIGHT WRAPPER ================= */
+.nav-right{
+  display:flex;
+  align-items:center;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .nav-links{
+    display:none;
+  }
+
+  .nav-container{
+    padding:15px 20px;
+  }
+}
+
+
+
+
+
+/* ================= LUXURY FOOTER ================= */
+
+.footer{
+  position:relative;
+  padding:100px 10% 30px;
+  color:white;
+  overflow:hidden;
+
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,196,0,0.08), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(173,0,33,0.15), transparent 50%),
+    linear-gradient(135deg,#0d0d0d,#1a0006,#0d0d0d);
+}
+
+/* Soft gold glow overlay */
+
+.footer::before{
+  content:"";
+  position:absolute;
+  top:-200px;
+  right:-200px;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle, rgba(255,196,0,0.2), transparent 70%);
+  filter:blur(100px);
+  opacity:.5;
+}
+
+/* ================= GRID ================= */
+
+.footer-container{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:60px;
+  z-index:2;
+}
+
+/* ================= BRAND ================= */
+
+.footer-brand img{
+  height:70px;
+  margin-bottom:20px;
+}
+
+.footer-brand h3{
+  color:#FFC400;
+  font-size:1.4rem;
+  margin-bottom:10px;
+}
+
+.footer-brand p{
+  color:#ccc;
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* ================= HEADINGS ================= */
+
+.footer-contact h4,
+.footer-social h4{
+  color:#FFC400;
+  margin-bottom:20px;
+  font-size:1.1rem;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+/* ================= CONTACT TEXT ================= */
+
+.footer-contact p{
+  color:#ccc;
+  margin-bottom:10px;
+  font-size:14px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+
+.social-icons{
+  display:flex;
+  gap:18px;
+}
+
+.social-icons a{
+  width:50px;
+  height:50px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+
+  border-radius:50%;
+  font-size:18px;
+  color:white;
+
+  backdrop-filter:blur(10px);
+
+  transition:.4s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Gold pulse effect */
+
+.social-icons a::before{
+  content:"";
+  position:absolute;
+  width:120%;
+  height:120%;
+  background:radial-gradient(circle, rgba(255,196,0,0.3), transparent 60%);
+  opacity:0;
+  transition:.4s ease;
+}
+
+/* HOVER EFFECT */
+
+.social-icons a:hover{
+  transform:translateY(-6px) scale(1.1);
+  border-color:#FFC400;
+  box-shadow:0 10px 30px rgba(255,196,0,0.3);
+}
+
+.social-icons a:hover::before{
+  opacity:1;
+}
+
+/* ================= FOOTER DIVIDER ================= */
+
+.footer-bottom{
+  position:relative;
+  text-align:center;
+  margin-top:70px;
+  padding-top:25px;
+  font-size:0.9rem;
+  color:#aaa;
+  z-index:2;
+}
+
+/* Animated shimmer line */
+
+.footer-bottom::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:200px;
+  height:2px;
+  background:linear-gradient(90deg,#FFC400,#AD0021,#FFC400);
+  background-size:200% auto;
+  animation:shineFooter 5s linear infinite;
+}
+
+@keyframes shineFooter{
+  to{background-position:200% center;}
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+  .footer{
+    padding:70px 6% 25px;
+  }
+
+  .footer-container{
+    gap:40px;
+  }
+
+}
+
+
+
+
+/* ================= RIGHT ================= */
+
+.hero-right{
+  position:relative;
+  z-index:1;
+}
+
+/* IMAGE */
+
+.hero-right img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+  border-radius:30px;
+
+  box-shadow:0 50px 120px rgba(0,0,0,0.25);
+  transition:.4s ease;
+  position:relative;
+  z-index:1; /* base layer */
+}
+
+/* IMAGE OVERLAY */
+
+.hero-right::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:30px;
+
+  background:linear-gradient(
+    to top,
+    rgba(0,0,0,.35),
+    transparent
+  );
+
+  z-index:2; /* above image */
+  pointer-events:none;
+}
+
+
+/* ================= FLOATING CARD ================= */
+
+.hero-card{
+  position:absolute;
+  bottom:-45px;
+  left:-45px;
+
+  background:linear-gradient(135deg,#ffffff,#f9f9f9);
+
+  padding:30px 38px;
+  border-radius:20px;
+
+  box-shadow:0 35px 100px rgba(0,0,0,0.25);
+
+  border-left:6px solid #FFC400;
+
+  transition:.3s ease;
+
+
+  z-index:3; /* ABOVE EVERYTHING */
+}
+
+/* TEXT */
+
+.hero-card h3{
+  font-size:30px;
+  color:#AD0021;
+  margin-bottom:5px;
+}
+
+.hero-card p{
+  color:#555;
+  font-size:14px;
+}
+
+/* ✨ HOVER EFFECT */
+
+.hero-right:hover img{
+  transform:scale(1.03);
+}
+
+.hero-right:hover .hero-card{
+  transform:translateY(-5px);
+}

@@ -1,0 +1,695 @@
+/* ================= HERO (FINAL LUXURY VERSION) ================= */
+
+.services-hero{
+  position:relative;
+  padding:180px 10% 140px;
+
+  background:
+    radial-gradient(circle at top left, rgba(255,196,0,.22), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(173,0,33,.10), transparent 60%),
+    linear-gradient(to bottom,#ffffff,#fafafa);
+
+  overflow:hidden;
+}
+
+/* ✨ EXTRA SOFT GLOW */
+
+.services-hero::before{
+  content:"";
+  position:absolute;
+
+  width:600px;
+  height:600px;
+
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-200px;
+  left:-200px;
+
+  filter:blur(140px);
+  z-index:0;
+}
+
+/* ================= GRID ================= */
+
+.hero-grid{
+  position:relative;
+  z-index:1;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:80px;
+}
+
+/* ================= LABEL ================= */
+
+.hero-label{
+  display:inline-block;
+  margin-bottom:12px;
+
+  font-size:0.8rem;
+  letter-spacing:3px;
+  font-weight:700;
+
+  color:#FFC400;
+}
+
+/* ================= LEFT ================= */
+
+.hero-left{
+  text-align:left;
+}
+
+.hero-left h1{
+  font-size:clamp(44px,5vw,68px);
+  font-weight:900;
+  color:#AD0021;
+  line-height:1.1;
+  margin-bottom:20px;
+}
+
+.hero-left h1 span{
+  color:#FFC400;
+}
+
+/* TEXT */
+
+.hero-left p{
+  font-size:1.2rem;
+  color:#555;
+  margin-bottom:40px;
+  max-width:520px;
+  line-height:1.7;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.hero-btn{
+  padding:16px 40px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  transition:.3s ease;
+}
+
+/* PRIMARY */
+
+.hero-btn.primary{
+  background:linear-gradient(135deg,#AD0021,#800018);
+  color:white;
+
+  box-shadow:0 25px 70px rgba(173,0,33,.45);
+}
+
+/* SECONDARY */
+
+.hero-btn.secondary{
+  border:2px solid #AD0021;
+  color:#AD0021;
+  background:white;
+}
+
+/* HOVER */
+
+.hero-btn:hover{
+  transform:translateY(-6px) scale(1.05);
+}
+
+/* ================= RIGHT ================= */
+
+.hero-right{
+  position:relative;
+  z-index:1;
+}
+
+/* IMAGE */
+
+.hero-right img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+  border-radius:30px;
+
+  box-shadow:0 50px 120px rgba(0,0,0,0.25);
+  transition:.4s ease;
+  position:relative;
+  z-index:1; /* base layer */
+}
+
+/* IMAGE OVERLAY */
+
+.hero-right::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:30px;
+
+  background:linear-gradient(
+    to top,
+    rgba(0,0,0,.35),
+    transparent
+  );
+
+  z-index:2; /* above image */
+  pointer-events:none;
+}
+
+
+/* ================= FLOATING CARD ================= */
+
+.hero-card{
+  position:absolute;
+  bottom:-45px;
+  left:-45px;
+
+  background:linear-gradient(135deg,#ffffff,#f9f9f9);
+
+  padding:30px 38px;
+  border-radius:20px;
+
+  box-shadow:0 35px 100px rgba(0,0,0,0.25);
+
+  border-left:6px solid #FFC400;
+
+  transition:.3s ease;
+
+
+  z-index:3; /* ABOVE EVERYTHING */
+}
+
+/* TEXT */
+
+.hero-card h3{
+  font-size:30px;
+  color:#AD0021;
+  margin-bottom:5px;
+}
+
+.hero-card p{
+  color:#555;
+  font-size:14px;
+}
+
+/* ✨ HOVER EFFECT */
+
+.hero-right:hover img{
+  transform:scale(1.03);
+}
+
+.hero-right:hover .hero-card{
+  transform:translateY(-5px);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+  .services-hero{
+    padding:120px 8%;
+  }
+
+  .hero-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+    gap:50px;
+  }
+
+  .hero-left{
+    text-align:center;
+  }
+
+  .hero-right img{
+    height:260px;
+  }
+
+  .hero-card{
+    position:static;
+    margin-top:25px;
+  }
+}
+
+
+
+/* ================= CONTACT INFO SECTION ================= */
+
+.contact-info-section {
+  padding:140px 8%;
+  background:#ffffff;
+  text-align:center;
+}
+
+/* HEADER */
+
+.contact-info-header h2 {
+  font-size:2.5rem;
+  font-weight:700;
+  color:#6e1f1f;
+  margin-bottom:15px;
+}
+
+.contact-info-divider {
+  width:70px;
+  height:4px;
+  background:#d4af37;
+  margin:20px auto 25px;
+  border-radius:2px;
+}
+
+.contact-info-header p {
+  max-width:600px;
+  margin:0 auto 70px;
+  font-size:1.05rem;
+  color:#666;
+  line-height:1.7;
+}
+
+/* CARDS */
+
+.contact-cards {
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.contact-card {
+  background:#faf6f2;
+  padding:40px 35px;
+  border-radius:25px;
+  min-width:250px;
+  box-shadow:0 20px 60px rgba(0,0,0,.06);
+  transition:.3s ease;
+}
+
+.contact-card h3 {
+  color:#6e1f1f;
+  margin-bottom:10px;
+  font-size:1.3rem;
+}
+
+.contact-card p {
+  color:#555;
+  font-size:1rem;
+}
+
+.contact-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 30px 90px rgba(0,0,0,.12);
+}
+
+
+/* ================= CONTACT CARDS (FINAL LUXURY) ================= */
+
+.contact-cards{
+  position:relative;
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:35px;
+
+  padding:120px 10%;
+
+  background:
+    radial-gradient(circle at top, rgba(255,196,0,.15), transparent 60%),
+    linear-gradient(to bottom,#f7f7f7,#ffffff);
+
+  overflow:hidden;
+}
+
+/* ✨ BACKGROUND GLOW */
+
+.contact-cards::before{
+  content:"";
+  position:absolute;
+
+  width:500px;
+  height:500px;
+
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-150px;
+  left:-150px;
+
+  filter:blur(120px);
+}
+
+/* ================= CARD ================= */
+
+.contact-card{
+  position:relative;
+
+  background:linear-gradient(135deg,#ffffff,#fafafa);
+
+  padding:45px 30px;
+  text-align:center;
+  border-radius:22px;
+
+  border:1px solid rgba(0,0,0,0.05);
+
+  box-shadow:0 20px 60px rgba(0,0,0,0.12);
+
+  transition:.4s ease;
+  overflow:hidden;
+}
+
+/* ✨ TOP ACCENT BAR */
+
+.contact-card::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:5px;
+
+  background:linear-gradient(90deg,#FFC400,#AD0021);
+}
+
+/* ✨ SOFT LIGHT GLOW */
+
+.contact-card::before{
+  content:"";
+  position:absolute;
+
+  width:180px;
+  height:180px;
+
+  background:radial-gradient(circle, rgba(255,196,0,.3), transparent 70%);
+  top:-60px;
+  right:-60px;
+
+  filter:blur(50px);
+  opacity:.5;
+
+  transition:.4s;
+}
+
+/* ================= ICON (NEW - IMPORTANT) ================= */
+
+.contact-card span{
+  display:block;
+  font-size:36px;
+  margin-bottom:15px;
+}
+
+/* ================= TITLE ================= */
+
+.contact-card h3{
+  color:#AD0021;
+  margin-bottom:10px;
+  font-size:1.35rem;
+  font-weight:700;
+}
+
+/* ================= TEXT ================= */
+
+.contact-card p{
+  color:#555;
+  font-size:0.95rem;
+  line-height:1.6;
+}
+
+/* ================= HOVER ================= */
+
+.contact-card:hover{
+  transform:translateY(-15px) scale(1.04);
+  box-shadow:0 35px 90px rgba(0,0,0,0.2);
+}
+
+/* ✨ GLOW BOOST */
+
+.contact-card:hover::before{
+  opacity:.9;
+  transform:scale(1.3);
+}
+
+
+
+
+
+
+/* ================= CONTACT HEADER ================= */
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.contact-header h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #6e1f1f; /* deep burgundy */
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.contact-divider {
+  width: 70px;
+  height: 4px;
+  background: #d4af37; /* soft gold */
+  margin: 20px auto 25px;
+  border-radius: 2px;
+}
+
+.contact-header p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ================= CONTACT SECTION ================= */
+
+.contact-section {
+  padding:140px 8%;
+  background:#faf6f2;
+  text-align:center;
+}
+
+/* HEADER */
+
+.contact-header h2 {
+  font-size:2.6rem;
+  font-weight:700;
+  color:#6e1f1f;
+  margin-bottom:15px;
+  letter-spacing:.5px;
+}
+
+.contact-divider {
+  width:70px;
+  height:4px;
+  background:#d4af37;
+  margin:20px auto 25px;
+  border-radius:2px;
+}
+
+.contact-header p {
+  max-width:650px;
+  margin:0 auto 70px;
+  font-size:1.1rem;
+  color:#666;
+  line-height:1.7;
+}
+
+/* FORM STYLING */
+
+.contact-form {
+  max-width:700px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding:16px 18px;
+  border-radius:14px;
+  border:1px solid #ddd;
+  font-size:1rem;
+  transition:.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline:none;
+  border-color:#d4af37;
+  box-shadow:0 0 0 3px rgba(212,175,55,.2);
+}
+
+.contact-form textarea {
+  min-height:150px;
+  resize:vertical;
+}
+
+.contact-form button {
+  background:#6e1f1f;
+  color:white;
+  padding:18px;
+  border:none;
+  border-radius:50px;
+  font-weight:600;
+  font-size:1.05rem;
+  cursor:pointer;
+  transition:.3s ease;
+  box-shadow:0 15px 40px rgba(110,31,31,.3);
+}
+
+.contact-form button:hover {
+  transform:translateY(-3px);
+  box-shadow:0 25px 60px rgba(110,31,31,.45);
+}
+
+
+/* ================= FORM SECTION ================= */
+
+.contact-form-section{
+  padding:120px 10%;
+  text-align:center;
+
+  background:
+    radial-gradient(circle at bottom, rgba(255,196,0,.2), transparent 60%),
+    linear-gradient(135deg,#ffffff,#f5f5f5);
+}
+
+/* TITLE */
+
+.contact-form-section h2{
+  font-size:2.5rem;
+  color:#AD0021;
+  margin-bottom:40px;
+  font-weight:800;
+}
+
+/* ================= FORM ================= */
+
+.contact-form{
+  max-width:650px;
+  margin:auto;
+
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+
+  background:white;
+  padding:40px;
+  border-radius:20px;
+
+  box-shadow:0 20px 60px rgba(0,0,0,0.1);
+
+  position:relative;
+}
+
+/* ✨ BORDER GLOW */
+
+.contact-form::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:20px;
+
+  border:1px solid rgba(255,196,0,.4);
+}
+
+/* INPUTS */
+
+.contact-form input,
+.contact-form textarea{
+  padding:16px;
+  border-radius:12px;
+  border:1px solid #ddd;
+
+  font-size:1rem;
+
+  transition:.3s;
+}
+
+/* FOCUS */
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+  outline:none;
+  border-color:#FFC400;
+  box-shadow:0 0 0 2px rgba(255,196,0,.3);
+}
+
+/* BUTTON */
+
+.contact-form button{
+  background:linear-gradient(135deg,#AD0021,#800018);
+  color:white;
+
+  padding:16px;
+  border:none;
+  border-radius:50px;
+
+  font-size:1.1rem;
+  font-weight:700;
+
+  cursor:pointer;
+
+  box-shadow:0 10px 30px rgba(173,0,33,0.5);
+
+  transition:.3s;
+}
+
+
+
+
+/* SELECT DROPDOWN */
+
+.contact-form select{
+  padding:16px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:1rem;
+  background:white;
+
+  position:relative;
+  z-index:10;
+
+  appearance:none;
+}
+
+/* FIX CLICK BLOCKING */
+.contact-form::before{
+  pointer-events:none;
+}
+/* FOCUS */
+
+.contact-form select:focus{
+  outline:none;
+  border-color:#FFC400;
+  box-shadow:0 0 0 2px rgba(255,196,0,.3);
+}
+
+/* 🔥 BUTTON HOVER */
+
+.contact-form button:hover{
+  transform:translateY(-4px) scale(1.05);
+  box-shadow:0 20px 50px rgba(173,0,33,0.7);
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+  .contact-hero h1{
+    font-size:2.2rem;
+  }
+
+  .contact-form{
+    padding:30px 20px;
+  }
+
+}

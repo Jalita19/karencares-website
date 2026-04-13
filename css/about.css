@@ -1,0 +1,902 @@
+/* ================= GLOBAL SECTION FLOW ================= */
+
+section{
+  position:relative;
+  z-index:1;
+}
+
+/* ================= HERO ================= */
+
+.services-hero{
+  position:relative;
+  padding:180px 10% 140px;
+
+  background:
+    radial-gradient(circle at top left, rgba(255,196,0,.22), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(173,0,33,.10), transparent 60%),
+    linear-gradient(to bottom,#ffffff,#fafafa);
+
+  overflow:hidden;
+  margin-bottom:-60px; /* 🔥 smooth transition */
+}
+
+.services-hero::before{
+  content:"";
+  position:absolute;
+
+  width:600px;
+  height:600px;
+
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-200px;
+  left:-200px;
+
+  filter:blur(140px);
+}
+
+/* ================= HERO GRID ================= */
+
+.hero-grid{
+  position:relative;
+  z-index:1;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:80px;
+}
+
+/* ================= HERO TEXT ================= */
+
+.hero-label{
+  display:inline-block;
+  margin-bottom:12px;
+  font-size:0.8rem;
+  letter-spacing:3px;
+  font-weight:700;
+  color:#FFC400;
+}
+
+.hero-left h1{
+  font-size:clamp(44px,5vw,68px);
+  font-weight:900;
+  color:#AD0021;
+  line-height:1.1;
+  margin-bottom:20px;
+  letter-spacing:-1px;
+}
+
+.hero-left h1 span{
+  color:#FFC400;
+}
+
+.hero-left p{
+  font-size:1.2rem;
+  color:#555;
+  margin-bottom:40px;
+  max-width:520px;
+  line-height:1.7;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.hero-btn{
+  padding:16px 40px;
+  border-radius:50px;
+  font-weight:700;
+  text-decoration:none;
+  transition:.3s ease;
+}
+
+.hero-btn.primary{
+  background:linear-gradient(135deg,#AD0021,#800018);
+  color:white;
+  box-shadow:0 25px 70px rgba(173,0,33,.45);
+}
+
+.hero-btn.secondary{
+  border:2px solid #AD0021;
+  color:#AD0021;
+  background:white;
+}
+
+.hero-btn:hover{
+  transform:translateY(-6px) scale(1.05);
+}
+
+/* ================= HERO IMAGE ================= */
+
+.hero-right{
+  position:relative;
+}
+
+.hero-right img{
+  width:100%;
+  height:460px;
+  object-fit:cover;
+  border-radius:30px;
+
+  box-shadow:0 50px 120px rgba(0,0,0,0.25);
+  transition:.4s ease;
+}
+
+.hero-right::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:30px;
+  background:linear-gradient(to top, rgba(0,0,0,.35), transparent);
+  pointer-events:none;
+}
+
+/* ================= FLOATING CARD ================= */
+
+.hero-card{
+  position:absolute;
+  bottom:-45px;
+  left:-45px;
+
+  background:linear-gradient(135deg,#ffffff,#f9f9f9);
+
+  padding:30px 38px;
+  border-radius:20px;
+
+  box-shadow:0 35px 100px rgba(0,0,0,0.25);
+  border-left:6px solid #FFC400;
+}
+
+.hero-card h3{
+  font-size:30px;
+  color:#AD0021;
+}
+
+.hero-card p{
+  color:#555;
+  font-size:14px;
+}
+
+/* ================= SECTION ================= */
+
+.about-section{
+  padding:140px 10%;
+
+  background:
+    radial-gradient(circle at left, rgba(255,196,0,.15), transparent 50%),
+    linear-gradient(to bottom,#ffffff,#f7f7f7);
+}
+
+/* WRAPPER */
+
+.about-wrapper{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:center;
+}
+
+/* ================= IMAGE ================= */
+
+.about-image{
+  position:relative;
+}
+
+.about-image img{
+  width:100%;
+  max-width:480px;
+  border-radius:20px;
+
+  box-shadow:0 30px 80px rgba(0,0,0,0.2);
+
+  position:relative;
+  z-index:2;
+}
+
+/* 🔥 LAYER EFFECT */
+
+.about-image::before{
+  content:'';
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  border-radius:20px;
+  background:#AD0021;
+
+  top:25px;
+  left:25px;
+
+  z-index:1;
+}
+
+/* ================= TEXT ================= */
+
+.about-content{
+  position:relative;
+}
+
+/* TAG */
+
+.about-tag{
+  display:inline-block;
+  color:#FFC400;
+  font-weight:700;
+  letter-spacing:3px;
+  font-size:0.75rem;
+  margin-bottom:10px;
+}
+
+/* TITLE */
+
+.about-content h2{
+  font-size:3rem;
+  line-height:1.2;
+  margin-bottom:20px;
+  color:#111;
+}
+
+/* RED HIGHLIGHT */
+
+.about-content h2 span{
+  color:#AD0021;
+}
+
+/* TEXT */
+
+.about-content p{
+  color:#444;
+  line-height:1.8;
+  margin-bottom:15px;
+}
+
+/* ================= FEATURE CARD ================= */
+
+.about-card{
+  margin-top:30px;
+
+  background:linear-gradient(135deg,#AD0021,#800018);
+  color:white;
+
+  padding:25px;
+  border-radius:15px;
+
+  font-weight:600;
+  line-height:1.6;
+
+  box-shadow:0 20px 50px rgba(173,0,33,0.3);
+
+  position:relative;
+}
+
+/* GOLD ACCENT LINE */
+
+.about-card::before{
+  content:'';
+  position:absolute;
+
+  width:60px;
+  height:4px;
+
+  background:#FFC400;
+
+  top:-10px;
+  left:20px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+  .about-wrapper{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .about-image::before{
+    display:none;
+  }
+
+  .about-content h2{
+    font-size:2rem;
+  }
+}
+
+
+
+.impact-section {
+  position: relative;
+  background: linear-gradient(135deg, #7a2f2f, #a94f4f);
+  padding: 120px 20px;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.impact-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%);
+}
+
+.impact-content {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+}
+
+.impact-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.impact-content p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  opacity: 0.95;
+  margin-bottom: 40px;
+}
+
+.impact-btn {
+  background: #d6a85f;
+  color: #222;
+  padding: 14px 40px;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.impact-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+
+/*======== MISSION (CINEMATIC FOUNDATION REDESIGN) ================= */
+
+.mission-section{
+  padding:200px 10%;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255,196,0,.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(173,0,33,.12), transparent 50%),
+    linear-gradient(135deg,#8b001a,#5a0010);
+
+  color:white;
+}
+
+/* SUBTLE GOLD LIGHT */
+
+.mission-section::before{
+  content:"";
+  position:absolute;
+  width:600px;
+  height:600px;
+  background:radial-gradient(circle, rgba(255,196,0,.25), transparent 70%);
+  top:-200px;
+  right:-200px;
+  filter:blur(120px);
+  opacity:.6;
+}
+
+/* ================= TITLE ================= */
+
+.mission-section h2{
+  font-size:3.2rem;
+  font-weight:900;
+  margin-bottom:40px;
+  letter-spacing:1px;
+  position:relative;
+  z-index:2;
+}
+
+/* GOLD ACCENT LINE */
+
+.mission-section h2::after{
+  content:"";
+  width:90px;
+  height:4px;
+  background:linear-gradient(90deg,#FFC400,#ffffff,#FFC400);
+  display:block;
+  margin:25px auto 0;
+  border-radius:10px;
+}
+
+/* ================= MAIN STATEMENT ================= */
+
+.mission-main{
+  max-width:900px;
+  margin:auto;
+
+  font-size:1.6rem;
+  line-height:2.1;
+  font-weight:400;
+  color:#f4f4f4;
+
+  position:relative;
+  z-index:2;
+}
+
+/* HIGHLIGHT KEY WORDS */
+
+.mission-main strong{
+  color:#FFC400;
+  font-weight:700;
+}
+
+/* ================= DETAILS GRID ================= */
+
+.mission-details{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:50px;
+  margin-top:100px;
+  position:relative;
+  z-index:2;
+}
+
+/* ================= DETAIL BOX ================= */
+
+.mission-box{
+  position:relative;
+  padding:50px 40px;
+  border-radius:30px;
+
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(15px);
+
+  border:1px solid rgba(255,255,255,.15);
+
+  transition:.4s ease;
+  overflow:hidden;
+}
+
+/* GOLD SIDE ACCENT */
+
+.mission-box::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:40px;
+  height:70px;
+  width:6px;
+  border-radius:10px;
+  background:linear-gradient(#FFC400,#AD0021);
+}
+
+/* SOFT INNER GLOW */
+
+.mission-box::after{
+  content:"";
+  position:absolute;
+  width:200px;
+  height:200px;
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-60px;
+  right:-60px;
+  filter:blur(60px);
+  opacity:.5;
+}
+
+/* TITLE */
+
+.mission-box h3{
+  font-size:1.4rem;
+  margin-bottom:15px;
+  font-weight:800;
+}
+
+/* TEXT */
+
+.mission-box p{
+  color:#eaeaea;
+  line-height:1.8;
+  font-size:1rem;
+}
+
+/* HOVER EFFECT */
+
+.mission-box:hover{
+  transform:translateY(-15px);
+  box-shadow:0 40px 100px rgba(0,0,0,.3);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+  .mission-section{
+    padding:130px 6%;
+  }
+
+  .mission-section h2{
+    font-size:2.2rem;
+  }
+
+  .mission-main{
+    font-size:1.2rem;
+    line-height:1.8;
+  }
+
+}
+
+/* ================= VALUES SECTION (LUXURY REDESIGN) ================= */
+
+.values-section{
+  padding:200px 10%;
+  position:relative;
+  overflow:hidden;
+
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255,196,0,.12), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(173,0,33,.08), transparent 50%),
+    linear-gradient(to bottom,#ffffff,#f8f6f4);
+}
+
+/* SECTION TITLE */
+
+.values-section .section-title{
+  font-size:3rem;
+  font-weight:800;
+  text-align:center;
+  margin-bottom:90px;
+  color:#AD0021;
+  position:relative;
+}
+
+.values-section .section-title::after{
+  content:"";
+  width:90px;
+  height:4px;
+  background:linear-gradient(90deg,#FFC400,#AD0021);
+  display:block;
+  margin:20px auto 0;
+  border-radius:10px;
+}
+
+/* GRID */
+
+.values-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:60px;
+}
+
+/* CARD */
+
+.value-card{
+  position:relative;
+  padding:60px 40px;
+  border-radius:35px;
+
+  background:rgba(255,255,255,0.9);
+  backdrop-filter:blur(15px);
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,.06),
+    0 0 0 1px rgba(255,255,255,.6);
+
+  transition:.5s ease;
+  overflow:hidden;
+}
+
+/* GOLD ACCENT BAR */
+
+.value-card::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:30px;
+  height:60px;
+  width:6px;
+  border-radius:10px;
+  background:linear-gradient(#FFC400,#AD0021);
+}
+
+/* SUBTLE GLOW */
+
+.value-card::after{
+  content:"";
+  position:absolute;
+  width:250px;
+  height:250px;
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-80px;
+  right:-80px;
+  filter:blur(60px);
+  opacity:.4;
+}
+
+/* ICON */
+
+.value-card span{
+  font-size:38px;
+  display:block;
+  margin-bottom:25px;
+}
+
+/* TITLE */
+
+.value-card h3{
+  font-size:1.6rem;
+  margin-bottom:20px;
+  font-weight:800;
+  color:#111;
+}
+
+/* TEXT */
+
+.value-card p{
+  font-size:1rem;
+  line-height:1.8;
+  color:#555;
+}
+
+/* HOVER EFFECT */
+
+.value-card:hover{
+  transform:translateY(-18px) scale(1.03);
+  box-shadow:0 50px 140px rgba(0,0,0,.15);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .values-section{
+    padding:120px 6%;
+  }
+
+  .values-section .section-title{
+    font-size:2rem;
+  }
+
+  .value-card{
+    padding:40px 25px;
+  }
+
+}
+
+.purpose-section {
+  background: linear-gradient(135deg, #7a2f2f, #a94f4f);
+  padding: 140px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.purpose-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255,255,255,0.1), transparent 60%);
+}
+
+.purpose-container {
+  max-width: 850px;
+  margin: auto;
+  position: relative;
+}
+
+.purpose-container h2 {
+  font-size: 2.7rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.purpose-container p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+/* ================= BOARD (PERSONALITY + LUXURY) ================= */
+
+.board{
+  padding:200px 10%;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255,196,0,.12), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(173,0,33,.08), transparent 50%),
+    linear-gradient(to bottom,#ffffff,#f7f5f4);
+  position:relative;
+  overflow:hidden;
+}
+
+/* SECTION TITLE */
+
+.board .section-title{
+  font-size:3rem;
+  font-weight:800;
+  color:#AD0021;
+  text-align:center;
+  margin-bottom:80px;
+  position:relative;
+}
+
+.board .section-title::after{
+  content:"";
+  width:80px;
+  height:4px;
+  background:linear-gradient(90deg,#FFC400,#AD0021);
+  display:block;
+  margin:20px auto 0;
+  border-radius:10px;
+}
+
+/* GRID */
+
+.board-grid{
+  display:flex;
+  flex-direction:column;
+  gap:60px;
+}
+
+/* CARD */
+
+.board-card{
+  background:white;
+  padding:50px;
+  border-radius:30px;
+
+  display:flex;
+  align-items:center;
+  gap:50px;
+
+  box-shadow:0 40px 100px rgba(0,0,0,.08);
+  transition:.4s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+/* GOLD SIDE ACCENT */
+
+.board-card::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  height:100%;
+  width:6px;
+  background:linear-gradient(#FFC400,#AD0021);
+}
+
+/* SUBTLE GLOW */
+
+.board-card::after{
+  content:"";
+  position:absolute;
+  width:250px;
+  height:250px;
+  background:radial-gradient(circle, rgba(255,196,0,.2), transparent 70%);
+  top:-80px;
+  right:-80px;
+  filter:blur(60px);
+  opacity:.4;
+}
+
+/* IMAGE */
+
+.board-card img{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  object-fit:cover;
+
+  border:6px solid white;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
+  transition:.4s ease;
+}
+
+/* INFO */
+
+.board-info{
+  max-width:600px;
+}
+
+.board-info h4{
+  font-size:1.6rem;
+  color:#111;
+  margin-bottom:5px;
+  font-weight:800;
+}
+
+.board-info span{
+  display:block;
+  font-size:.9rem;
+  letter-spacing:1px;
+  color:#AD0021;
+  text-transform:uppercase;
+  margin-bottom:15px;
+  font-weight:600;
+}
+
+.board-info p{
+  color:#555;
+  line-height:1.8;
+  font-size:1rem;
+}
+
+/* HOVER EFFECT */
+
+.board-card:hover{
+  transform:translateY(-15px);
+  box-shadow:0 60px 140px rgba(0,0,0,.15);
+}
+
+.board-card:hover img{
+  transform:scale(1.05);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+  .board-card{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .board-info{
+    max-width:100%;
+  }
+
+}
+
+
+.about-cta {
+  background: linear-gradient(135deg, #7a2f2f, #a94f4f);
+  padding: 120px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%);
+}
+
+.about-cta h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-cta p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+  margin-bottom: 40px;
+}
+
+.about-cta .btn {
+  display: inline-block;
+  background: #d6a85f;
+  color: #222;
+  padding: 16px 45px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.about-cta .btn:hover {
+  background: white;
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
