@@ -351,7 +351,7 @@ section{
 
 .who-we-serve h2{
   font-size:38px;
-  color:#AD0021;
+  color:#6e1f1f;
   margin-bottom:50px;
 }
 
@@ -411,6 +411,7 @@ section{
 
 /* ================= CARD ================= */
 
+/* CARD */
 .service-card{
   background:white;
   border-radius:28px;
@@ -419,24 +420,38 @@ section{
   transition:.4s ease;
   display:flex;
   flex-direction:column;
+
+  height:100%; /* ⬅️ keeps cards consistent */
 }
 
 /* IMAGE WRAPPER */
-
 .service-image{
   position:relative;
+  width:100%;
+  height:420px; /* ⬅️ BIGGER (this is the key) */
   overflow:hidden;
 }
 
-/* FIXED IMAGE PROPORTION */
-
+/* IMAGE */
 .service-image img{
   width:100%;
-  height:600px;   /* bold hero-style */
+  height:100%;
   object-fit:cover;
   display:block;
+  transition:transform .5s ease;
 }
 
+
+.service-image::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.5));
+}
+/* HOVER ZOOM */
+.service-card:hover img{
+  transform:scale(1.08);
+}
 
 /* BADGE */
 
