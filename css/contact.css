@@ -883,3 +883,30 @@ section{
     text-align:center;
   }
 }
+
+
+
+/* DEFAULT (DESKTOP) */
+.donate-btn{
+  background:#6e1f1f;
+  color:#fff;
+  padding:10px 20px;
+  border-radius:30px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+  .nav-links{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .donate-btn{
+    margin-top:15px;
+    padding:12px 25px;
+  }
+
+}

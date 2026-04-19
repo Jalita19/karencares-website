@@ -266,24 +266,29 @@ body{
 }
 
 /* ================= RIGHT IMAGE ================= */
+/* HERO RIGHT CONTAINER */
 .hero-right{
-  flex:1;
   display:flex;
   justify-content:center;
-}
+  align-items:center;
 
+  overflow:visible; /* ⬅️ prevents clipping */
+}
+/* IMAGE STYLE */
 /* IMAGE STYLE */
 .hero-right img{
   width:100%;
   max-width:520px;
+
+  height:auto; /* ⬅️ IMPORTANT */
+  object-fit:contain; /* ⬅️ prevents cutting */
+
   border-radius:20px;
 
-  /* 🔥 DEPTH */
   box-shadow:0 20px 60px rgba(0,0,0,0.2);
 
   transition:0.4s;
 }
-
 /* HOVER */
 .hero-right img:hover{
   transform:scale(1.05);
@@ -1367,4 +1372,30 @@ section{
     width:100%;
     text-align:center;
   }
+}
+
+
+/* DEFAULT (DESKTOP) */
+.donate-btn{
+  background:#6e1f1f;
+  color:#fff;
+  padding:10px 20px;
+  border-radius:30px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+  .nav-links{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .donate-btn{
+    margin-top:15px;
+    padding:12px 25px;
+  }
+
 }
